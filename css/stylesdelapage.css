@@ -1,0 +1,440 @@
+/* --- Réinitialisation --- */
+/* ========= COULEURS ET BASE ========= */
+:root {
+    --brand-blue: #113859;  /* Définir une couleur principale (bleu) pour l'ensemble du site */
+    --maxw: 1000px;         /* Largeur maximale des éléments (utilisée pour centrer les sections) */
+    --gap: 1.5rem;          /* Espacement global pour les marges et paddings */
+    --bg: #f7f9fc;          /* Couleur de fond générale du site */
+    --fg: #222;             /* Couleur de texte principale */
+}
+
+/* --- Accessibilité --- */
+/* Visibilité cachée mais accessible aux lecteurs d'écran */
+.visually-hidden-focusable {
+    position: absolute;
+    left: -9999px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+/* Styles lors de l'interaction (focus) avec les éléments visuellement cachés */
+.visually-hidden-focusable:focus {
+    position: static;
+    width: auto;
+    height: auto;
+    padding: .5rem 1rem;
+    background: #fff;
+    color: #000;
+    outline: 2px solid #000;
+    outline-offset: 2px;
+}
+
+/* --- Barre de Navigation (Navbar) --- */
+
+/* Navbar compacte (applicable quand la taille de l'écran est petite) */
+.navbar.is-compact {
+    background: var(--brand-blue);  /* Utilisation de la couleur définie précédemment */
+}
+
+.navbar .btn-light.text-primary {
+    background-color: #fff;         /* Fond des boutons */
+    color: #113859;                 /* Texte bleu foncé */
+    border: 1px solid #113859;      /* Bordure bleu foncé */
+}
+
+/* Effet au survol des boutons */
+.navbar .btn-light.text-primary:hover {
+    background-color: #0b2a47;      /* Bleu foncé au survol */
+    border-color: #0b2a47;          /* Bordure bleue foncée */
+}
+
+/* --- Hero Section (Image de Fond, Texte) --- */
+
+/* Hero section avec image de fond en plein écran */
+.hero {
+    position: relative;
+    background-image: url('https://cdn.pixabay.com/photo/2021/10/29/17/01/nature-6752421_960_720.jpg');
+    background-size: cover;          /* Couvre toute la zone sans distorsion */
+    background-position: center;     /* Positionne l'image au centre */
+    min-height: 70vh;                 /* Hauteur minimale de 70% de la fenêtre */
+    padding: 4rem 0;                  /* Espacement autour du texte */
+    color: #fff;                     /* Texte en blanc */
+    display: flex;
+    align-items: center;             /* Aligne le contenu verticalement */
+    justify-content: start;          /* Aligne le contenu à gauche */
+}
+
+/* Image dans la section hero */
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Texte de la section hero */
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+}
+
+/* Overlay sombre au-dessus de l'image de fond */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .45);  /* Ombre noire translucide */
+    z-index: 1;
+}
+
+/* Boutons de la section hero */
+.hero .btn-primary {
+    background-color: #fff;           /* Fond blanc */
+    color: #113859;                   /* Texte bleu foncé */
+    border: 1px solid #113859;        /* Bordure bleu foncé */
+}
+
+/* Effet au survol des boutons */
+.hero .btn-primary:hover {
+    background-color: #113859;        /* Fond bleu foncé au survol */
+    border-color: #113859;
+}
+
+.hero .container, .hero .hero-copy {
+    position: relative;
+    z-index: 2;
+}
+
+.hero .hero-copy {
+    background: rgba(0, 0, 0, .35);  /* Fond sombre semi-translucide */
+    padding: 1.5rem 2rem;             /* Espacement interne */
+    border-radius: .35rem;            /* Bords arrondis */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .18);  /* Ombre autour de la zone */
+    color: #fff;
+    backdrop-filter: blur(3px);       /* Flou en arrière-plan */
+}
+
+.hero h1, .hero p {
+    color: #fff;  /* Texte en blanc */
+}
+
+/* Decouvrir */
+.text-primary {
+    color: #113859 !important; /* remplace par la couleur */
+}
+#decouvrir h2 {
+    color: #113859; /* couleur que tu veux */
+}
+
+
+/* --- Cartes et Grilles --- */
+
+/* Cartes dans le contenu principal */
+.card-img-top {
+    height: 220px;
+    object-fit: cover;  /* Les images occupent toute la carte sans déformation */
+}
+
+/* Le conteneur image + overlay */
+.image-card {
+    position: relative;
+}
+
+/* L’overlay qui chevauche l’image */
+.image-card .text-overlay {
+    position: absolute;
+    left: 50%;
+    bottom: -40px;        /* ↙ décale vers le bas pour créer l’effet chevauché */
+    transform: translateX(-50%);
+    width: 90%;
+    background: white;
+    padding: 1.5rem 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* Le bloc parent doit avoir du padding en bas sinon le texte déborde */
+#carte .col-lg-6 {
+    padding-bottom: 60px;
+}
+
+/* Titres et texte */
+.image-card .text-overlay h2 {
+    margin-bottom: .5rem;
+    font-weight: 700;
+    font-size: 1.7rem;
+    color: #000;
+}
+
+.image-card .text-overlay p {
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+
+/* --- Section Découvrez le canal du Midi --- */
+.section-decouvrir h2 {
+    font-size: 3rem;    /* Augmente la taille du titre */
+    font-weight: 700;   /* Gras pour le titre */
+    color: #113859;     /* Bleu foncé */
+    margin-bottom: 1rem; /* Espace sous le titre */
+}
+
+#decouvrir p {
+    font-size: 1.2rem;   /* Taille de police plus petite pour la description */
+    color: #555;         /* Gris clair pour la description */
+    font-weight: 400;    /* Poids normal pour la description */
+}
+
+#decouvrir {
+    text-align: left;    /* Aligne le texte à gauche */
+    padding-top: 4rem;   /* Marge du haut pour mieux espacer de la navbar */
+}
+
+#decouvrir header {
+    margin-bottom: 2rem; /* Marge sous l'en-tête */
+}
+
+/* --- Section Parcourir (Vignettes et Images) --- */
+.section-parcourir {
+    background: #113859; /* Dégradé de fond */
+    color: #fff;   /* Texte en blanc */
+}
+
+.object-fit-cover {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 0.5rem;  /* Bords arrondis */
+    transition: transform .3s ease, opacity .3s ease;  /* Animation sur le survol */
+}
+
+/* Effet au survol des vignettes */
+.vignette:hover .object-fit-cover {
+    transform: scale(1.02);  /* Légère mise à l'échelle */
+    opacity: 0.95;           /* Réduit l'opacité */
+}
+
+.thumb-label {
+    position: absolute;
+    left: 0.75rem;
+    bottom: 0.75rem;
+    background: rgba(0, 0, 0, 0.65);  /* Fond semi-transparent */
+    color: #fff;           /* Texte blanc */
+    font-weight: 500;
+    padding: 0.35rem 0.65rem;
+    border-radius: 0.375rem;
+    font-size: 0.95rem;
+    letter-spacing: 0.02em;
+}
+
+/* --- Informations Pratiques --- */
+
+/* --- Bloc Carte + Infos pratiques --- */
+
+/* --- FOND GÉNÉRAL DE LA SECTION CARTE --- */
+#carte {
+    background-color: #113859; /* Fond bleu foncé */
+    padding: 3rem 0;
+}
+
+#carte .col-lg-6 .h-100.p-4 {
+    background-color: #0E3052; /* Bleu plus clair*/
+}
+
+#carte h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+
+#carte .container {
+    display: flex;
+    gap: 2rem;  /* Espacement entre la carte et les infos pratiques */
+}
+
+#carte .h-100 {
+    height: 100%; /* Assure que les colonnes occupent toute la hauteur */
+}
+
+#carte img {
+    object-fit: cover;
+    width: 100%;
+    height: auto;
+}
+
+/* Bloc texte sous l'image (J’organise ma visite) */
+.text-overlay {
+    padding: 1.5rem 2rem;
+    background: white;
+    border-radius: 0 0 0.5rem 0.5rem; /* arrondis bas */
+}
+
+/* --- Texte "J’organise ma visite" --- */
+.text-overlay h2 {
+    color: black;
+    font-size: 1.6rem; /* Taille du titre */
+    font-weight: 700;
+    padding: 1rem 3rem;
+    margin-bottom: 0.5rem; /* Espacement sous le titre */
+}
+
+/* --- Description sous le titre --- */
+.text-overlay p {
+    font-size: 1rem; /* Taille du texte */
+    color: #555; /* Gris clair pour la description */
+    margin-bottom: 1rem;
+    font-weight: 400; /* Poids normal */
+    padding: 0rem 3rem;
+}
+/* Boutons */
+.text-overlay .btn {
+    padding: .6rem 1.1rem;
+    font-size: .95rem;
+    font-weight: 600;
+    border-radius: .4rem;
+}
+
+/* Boutons dans la section "J'organise ma visite" */
+#carte .btn-primary {
+    background-color: #113859; /* Bleu foncé */
+    color: white;
+    border: 1px solid #113859;
+    padding: 0.5rem 0.5rem;
+}
+
+/* Effet au survol des boutons */
+#carte .btn-primary:hover {
+    background-color: #0b2a47; /* Un bleu plus foncé au survol */
+    border-color: #0b2a47;
+}
+/* Colonne des infos pratiques */
+#carte .infos-wrapper {
+    background-color: #2d5da5; /* Fond bleu foncé pour la section */
+    color: white;  /* Texte en blanc */
+    padding: 2rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+/* --- Titre dans la section Infos pratiques --- */
+#carte .infos-wrapper h2 {
+    color: #ffffff;  /* Blanc pour le titre */
+    font-weight: 700;
+    font-size: 2rem;  /* Taille du titre */
+    margin-bottom: 1rem;
+    letter-spacing: 0.2px;
+}
+
+#carte .info-icon {
+    color: white;
+}
+
+/* Alignement parfait des titres + icônes */
+.info-item .info-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;              /* espace icône/titre */
+    margin-bottom: 0.25rem;  /* espace avec texte */
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.info-item p {
+    margin-left: 1.6rem;     /* décale le texte sous le titre */
+    margin-bottom: 0;        /* colle au modèle */
+    color: #e4eef7;          /* couleur douce comme la maquette */
+}
+
+.info-icon {
+    font-size: 1.1rem;
+    color: #7cc4ff;
+    flex-shrink: 0;
+}
+
+
+/* Styles des boutons Pills */
+#carte .btn-pill {
+    padding: .35rem .85rem;
+    border-width: 1px;
+    background-color: rgb(50, 79, 136); /* Bleu foncé */
+    color: white; /* Texte blanc */
+    border-color: rgba(150, 160, 179, 0.78); /* Bordure */
+    font-size: 0.9rem;
+    font-weight: 500;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+#carte .btn-pill:hover {
+    background-color: #0b2a47; /* Fond bleu plus foncé au survol */
+    color: white; /* Texte toujours blanc */
+    border-color: #0b2a47;
+}
+
+/* Mise en forme des liens */
+#carte .link-light {
+    color: white  !important; /* Lien */
+}
+
+.partenaires h2 {
+    color: #113859; /*  */
+}
+
+
+
+
+/* --- Footer --- */
+footer {
+    background-color: #0b2a47;
+    color: #fff;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover, footer a:focus {
+    text-decoration: underline;
+    color: #fff;
+}
+
+
+
+/* --- Réductions de Mouvement et Accessibilité --- */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* --- Bouton pour remonter en haut --- */
+.btn-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #296191;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 22px;
+    display: none; /* Caché par défaut */
+    transition: opacity 0.3s;
+    z-index: 9999; /* Toujours au-dessus */
+}
+
+.btn-top:hover {
+    background: #8796a5;
+}
+

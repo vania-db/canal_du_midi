@@ -1,0 +1,16 @@
+# Autorise tout moteur de recherche à explorer le site
+User-agent: *
+Allow: /
+
+# Empêche l’indexation des fichiers techniques
+Disallow: /css/
+Disallow: /js/
+
+
+# Pour ne PAS indexer une page précise (ex : mentions),
+# il vaut mieux utiliser dans la page :
+#   <meta name="robots" content="noindex,nofollow">
+# plutôt qu'une directive non standard ici.
+
+# Plan du site (à adapter le jour où le site sera en ligne)
+Sitemap: https://www.exemple.com/sitemap.xml

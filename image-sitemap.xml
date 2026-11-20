@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Image Sitemap utilisé uniquement dans un cadre pédagogique (BTS SIO).
+  Il permet de montrer comment déclarer des images aux moteurs de recherche.
+  Le site n'est PAS destiné à être indexé.
+-->
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Page d’accueil -->
+  <url>
+    <loc>http://localhost/ProjetFinalCanal/index.html</loc>
+
+    <image:image>
+      <image:loc>http://localhost/ProjetFinalCanal/img/hero.jpg</image:loc>
+      <image:title>Panorama du canal du Midi à Carcassonne</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>http://localhost/ProjetFinalCanal/img/peniches.png</image:loc>
+      <image:title>Péniches amarrées près du port de Carcassonne</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>http://localhost/ProjetFinalCanal/img/pont-canal.jpg</image:loc>
+      <image:title>Aqueduc du Fresquel</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>http://localhost/ProjetFinalCanal/img/beziers-fonseranes.jpg</image:loc>
+      <image:title>Écluses de Fonseranes (illustration)</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>http://localhost/ProjetFinalCanal/img/hedoniste.jpg</image:loc>
+      <image:title>Balade en bateau sur le canal</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>http://localhost/ProjetFinalCanal/img/velos-canal.jpg</image:loc>
+      <image:title>Balade à vélo le long du canal du Midi</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>http://localhost/ProjetFinalCanal/img/canal-enfants.jpg</image:loc>
+      <image:title>Promenade familiale à pied le long du canal</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>http://localhost/ProjetFinalCanal/img/Carte-canal-du-Midi.jpg</image:loc>
+      <image:title>Carte UNESCO du canal du Midi</image:title>
+    </image:image>
+  </url>
+
+</urlset>

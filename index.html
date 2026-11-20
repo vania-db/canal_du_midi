@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="fr"> <!-- Indique la langue du contenu (français) -->
+<head>
+    <meta charset="UTF-8"> <!-- Définit l'encodage des caractères -->
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Permet une adaptation du contenu sur mobile -->
+    <title>Canal du Midi</title> <!-- Titre de la page, qui apparaît dans l'onglet du navigateur -->
+    <meta name="description" content="Page d’accueil du projet Canal du Midi, patrimoine mondial de l'UNESCO"> <!-- Description pour les moteurs de recherche -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Lien vers la feuille de style de Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"> <!-- Lien vers les icônes Bootstrap -->
+    <link href="css/stylesdelapage.css" rel="stylesheet"> <!-- Lien vers le fichier CSS personnalisé -->
+</head>
+
+<body>
+<!-- Flèche pour remonter -->
+<a href="#" id="btnTop" class="btn-top">▲</a>
+
+<!-- Lien d’évitement pour améliorer l’accessibilité (pour les lecteurs d'écran) -->
+<a class="visually-hidden-focusable" href="#contenu">Aller au contenu</a>
+
+<!-- NAVBAR COMPACTE -->
+<header>
+    <nav class="navbar navbar-expand-md is-compact sticky-top shadow-sm" aria-label="Navigation principale"> <!-- Navigation principale avec un menu rétractable sur mobile -->
+        <div class="container">
+            <!-- Logo + nom -->
+            <a class="navbar-brand d-flex align-items-center gap-2 text-white" href="#">
+                <img src="img/logo-canal-du-midi-blanc.png" alt="Logo Canal" width="28" height="28" aria-hidden="true">
+                <span>Canal du Midi</span>
+            </a>
+
+            <!-- Burger (menu mobile) -->
+            <button class="navbar-toggler navbar-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Basculer la navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Liens de navigation -->
+            <div id="navMain" class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto align-items-md-center">
+                    <li class="nav-item"><a class="nav-link text-white-50" href="#decouvrir">Découvrir</a></li>
+                    <li class="nav-item"><a class="nav-link text-white-50" href="#parcourir">Parcourir</a></li>
+                    <li class="nav-item ms-md-3">
+                        <a class="btn btn-light text-primary" href="#carte">Carte interactive</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- HERO PLEIN ÉCRAN (section principale de la page d’accueil) -->
+<section class="hero d-flex align-items-center">
+    <div class="container">
+        <div class="col-12 col-lg-8">
+            <div class="hero-copy">
+                <h1 class="display-5 fw-bold mb-2">Bienvenue sur le canal du Midi</h1>
+                <p class="lead mb-4">Patrimoine mondial de l’UNESCO — Port, écluses et ouvrages d’art autour de Carcassonne.</p>
+                <div class="d-flex gap-3">
+                    <a class="btn btn-primary" href="#decouvrir">Découvrir</a>
+                    <a class="btn btn-outline-light" href="#carte">Organiser ma visite</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTENU PRINCIPAL -->
+<main id="contenu" tabindex="-1">
+
+    <!-- SECTION DECOUVRIR (présentation des informations sur le canal du Midi) -->
+    <section id="decouvrir" class="py-5">
+        <div class="container">
+            <header class="mb-4">
+                <h2 class="h1 fw-bold text-primary mb-1">Découvrez le canal du Midi</h2>
+                <p class="text-secondary mb-0">Un bien exceptionnel&nbsp;!</p>
+            </header>
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+                <!-- Carte 1 -->
+                <article class="col">
+                    <div class="card h-100 shadow-sm rounded-3 overflow-hidden">
+                        <img src="img/CanalPatrimoine.jpg" class="card-img-top" alt="Le port et les berges du canal du Midi à Carcassonne" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Un patrimoine mondial</h3>
+                            <p class="card-text mb-3">
+                                Classé par l’UNESCO depuis 1996, le canal relie ouvrages d'art et paysages.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Carte 2 -->
+                <article class="col">
+                    <div class="card h-100 shadow-sm rounded-3 overflow-hidden">
+                        <img
+                                src="img/canaldumidibref.jpg"
+                                class="card-img-top"
+                                alt="Aqueduc du Fresquel et ouvrages hydrauliques"
+                                loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Le canal en bref</h3>
+                            <p class="card-text mb-3">
+                                Histoire, tracés, gestion hydraulique&nbsp;: écluses, déversoirs, aqueducs.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Carte 3 -->
+                <article class="col">
+                    <div class="card h-100 shadow-sm rounded-3 overflow-hidden">
+                        <img
+                                src="img/canaldumidibateaux.jpg"
+                                class="card-img-top"
+                                alt="Écluses emblématiques et points de vue incontournables"
+                                loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Les incontournables</h3>
+                            <p class="card-text mb-3">
+                                Épanchoir de Foucaud, aqueduc du Fresquel, écluses d'Herminis, de la Douce, de Lalande...
+                            </p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION PARCOURIR (options de découverte du canal) -->
+    <section id="parcourir" class="py-5 section-parcourir">
+        <div class="container">
+            <header class="text-white mb-4">
+                <h2 class="h1 fw-bold mb-1">Parcourez le canal du Midi</h2>
+                <p class="mb-0">et ses territoires, à votre rythme</p>
+            </header>
+
+            <div class="row g-4">
+                <!-- VIGNETTE 1 -->
+                <div class="col-12 col-md-4">
+                    <a href="#" class="position-relative d-block vignette">
+                        <img src="img/canalBateau.jpg" class="object-fit-cover img-fluid" alt="Balade en bateau sur le canal du Midi" loading="lazy">
+                        <span class="thumb-label">En bateau</span>
+                    </a>
+                </div>
+
+                <!-- VIGNETTE 2 -->
+                <div class="col-12 col-md-4">
+                    <a href="#" class="position-relative d-block vignette">
+                        <img src="img/canaldumidiavelo.jpg" class="object-fit-cover img-fluid" alt="Balade à vélo le long du canal du Midi" loading="lazy">
+                        <span class="thumb-label">À vélo</span>
+                    </a>
+                </div>
+
+                <!-- VIGNETTE 3 -->
+                <div class="col-12 col-md-4">
+                    <a href="#" class="position-relative d-block vignette">
+                        <img src="img/canalPied.jpg" class="object-fit-cover img-fluid" alt="Promenade à pied sur les rives du canal du Midi" loading="lazy">
+                        <span class="thumb-label">À pied</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION CARTE + INFOS PRATIQUES (carte interactive et informations pratiques) -->
+    <section id="carte" class="py-5">
+        <div class="container">
+            <div class="row g-4 align-items-stretch">
+                <!-- Colonne gauche : Carte + CTA -->
+                <div class="col-12 col-lg-6">
+                    <div class="h-100 border rounded-3 shadow-sm bg-white">
+
+                        <img src="img/Carte-canal-du-Midi-details-titre-RVB-BD-1-1024x395.jpg" class="img-fluid rounded mb-3" alt="Carte du canal du Midi autour de Carcassonne" loading="lazy">
+                        <div class="text-overlay">
+                            <!-- <div class="position-absolute bottom-0 start-0 w-100 p-4 bg-white rounded-3 m-3 text-overlay">-->
+                            <h2 class="h4">J’organise ma visite</h2>
+                            <p>Repérez ports, écluses et haltes autour de Carcassonne.</p>
+                            <div class="d-flex flex-wrap gap-3 mt-3">
+                                <a class="btn btn-primary" href="#">Carte interactive</a>
+                                <a class="btn btn-outline-primary" href="#">Itinéraires locaux</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Colonne droite : Infos pratiques -->
+                <div class="col-12 col-lg-6">
+                    <div class="h-100 p-4 rounded-3 shadow-sm text-white">
+                        <h2 class="h2 mb-3">Infos pratiques — secteur Carcassonne</h2>
+
+                        <!-- Boutons Pills -->
+                        <div class="d-flex flex-wrap gap-2 mb-4">
+                            <button type="button" class="btn btn-sm btn-outline-light rounded-pill btn-pill">Port équipé</button>
+                            <button type="button" class="btn btn-sm btn-outline-light rounded-pill btn-pill">Haltes conseillées</button>
+                            <button type="button" class="btn btn-sm btn-outline-light rounded-pill btn-pill">Bonnes pratiques</button>
+                        </div>
+
+                        <!-- Liste d’infos -->
+                        <div class="mb-3 info-item">
+                            <div class="info-title">
+                                <i class="bi bi-check-circle-fill info-icon"></i>
+                                <span>Port de Carcassonne</span>
+                            </div>
+                            <p>Pontons avec eau & électricité, sanitaires/douches, laverie. Accès proche gare.</p>
+                        </div>
+
+                        <div class="mb-3 info-item">
+                            <div class="info-title">
+                                <i class="bi bi-check-circle-fill info-icon"></i>
+                                <span>Haltes à proximité</span>
+                            </div>
+                            <p><strong>Trèbes</strong> (triple écluse, ancien moulin) — <strong>Puichéric</strong> (écluse de l’Aiguille sculptée).</p>
+                        </div>
+
+                        <div class="mb-3 info-item">
+                            <div class="info-title">
+                                <i class="bi bi-check-circle-fill info-icon"></i>
+                                <span>Respect du canal (VNF)</span>
+                            </div>
+                            <p>Navigation et berges : prudence, vitesse modérée, priorité aux manœuvres d’écluses, protection de la faune et des rives.</p>
+                        </div>
+
+
+                        <!-- Lien complémentaire -->
+                        <a href="#" class="link-light text-decoration-underline mt-3 d-inline-block">
+                            Conseils VNF &amp; sécurité
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION PARTENAIRES (logos des partenaires) -->
+    <section class="partenaires bg-white py-5">
+        <div class="container py-4">
+            <h2 class="h4 fw-bold text-left mb-4">Partenaires</h2>
+
+
+            <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-6 g-4 justify-content-center text-center">
+                <div class="col">
+                    <img src="img/logo-aude.jpg" class="img-fluid logo-partenaire" alt="Département de l’Aude" loading="lazy">
+                </div>
+
+                <div class="col">
+                    <img src="img/logo-herault.jpg" class="img-fluid logo-partenaire" alt="Communauté de communes / tourisme" loading="lazy">
+                </div>
+
+                <div class="col">
+                    <img src="img/logo-tarn.jpg" class="img-fluid logo-partenaire" alt="Département du Tarn" loading="lazy">
+                </div>
+
+                <div class="col">
+                    <img src="img/logo-region-occitanie.jpg" class="img-fluid logo-partenaire" alt="Région Occitanie" loading="lazy">
+                </div>
+
+                <div class="col">
+                    <img src="img/logo-prefet-occitanie.jpg" class="img-fluid logo-partenaire" alt="Préfecture de Région" loading="lazy">
+                </div>
+
+                <div class="col">
+                    <img src="img/logo-vnf.jpg" class="img-fluid logo-partenaire" alt="VNF — Voies Navigables de France" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="py-4">
+    <div class="container d-flex justify-content-between align-items-center flex-wrap gap-2">
+        <small class="mb-0">© <span id="year"></span> - Canal du Midi (maquette)</small>
+        <nav aria-label="Navigation de pied de page">
+            <a class="link-light text-decoration-underline me-3" href="mention.html">Mentions légales</a>
+            <a class="link-light text-decoration-underline me-3" href="#contenu">Crédits images</a>
+        </nav>
+    </div>
+</footer>
+
+<!-- SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script>
+    // Mise à jour automatique de l’année
+    document.getElementById('year').textContent = new Date().getFullYear(); // Met à jour l'année du copyright
+</script>
+
+<!-- SCRIPT FLÈCHE -->
+<script>
+    // Bouton retour haut
+    let btn = document.getElementById('btnTop');
+
+    window.addEventListener('scroll', function() {
+        if (window.scrollY > 200) {
+            btn.style.display = 'block';
+        } else {
+            btn.style.display = 'none';
+        }
+    });
+
+    btn.addEventListener('click', function(e) {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+</script>
+
+</body>
+</html>
+
